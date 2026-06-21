@@ -1,0 +1,3 @@
+Метод,Precision,Recall,F1-score
+Z-score,0.04,0.011,0.018
+Isolation Forest,0.134,0.134,0.134
